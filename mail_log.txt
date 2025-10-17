@@ -1,0 +1,7 @@
+[2025-10-17 15:50:33] 🚀 Sistem başlatıldı. IMAP'e bağlanılıyor...
+[2025-10-17 15:50:37] ✅ Mail gönderildi -> Google <no-reply@accounts.google.com>, konu: ❌ Başvuru Reddedildi
+[2025-10-17 15:50:37] ❌ Red -> Google <no-reply@accounts.google.com> (Ad, Soyad veya TC eksik)
+[2025-10-17 16:04:01] ✅ Mail gönderildi -> GitHub <noreply@github.com>, konu: ❌ Başvuru Reddedildi
+[2025-10-17 16:04:01] ❌ Red -> GitHub <noreply@github.com> (Ad, Soyad veya TC eksik)
+[2025-10-17 16:04:19] ✅ Mail gönderildi -> Mail Delivery Subsystem <mailer-daemon@googlemail.com>, konu: ❌ Başvuru Reddedildi
+[2025-10-17 16:04:19] ❌ Red -> Mail Delivery Subsystem <mailer-daemon@googlemail.com> (Ad, Soyad veya TC eksik)
